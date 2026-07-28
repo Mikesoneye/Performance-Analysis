@@ -72,33 +72,40 @@ riders * price AS revenue,
 LEFT JOIN cost_table b
 ON a.yr = b.yr;
 ```
-- On Power BI, the values on `yr` column were re-interpreted using the conditional column on power query editor. The 0 value was interpreted as 2021 while value 1 was interpreted as 2022 
+- On Power BI, the values on `yr` column were re-interpreted using the conditional column on power query editor. The 0 value was interpreted as 2021 while value 1 was interpreted as 2022
+<img width="858" height="42" alt="Capture 13" src="https://github.com/user-attachments/assets/37157cc4-2404-4703-8bb2-4dbc95a26f90" />
 
-Exploratory Data Analysis
+## Exploratory Data Analysis
 During the exploratory data analysis, I examined the dataset to understand the seasonality, timing of sales, and trend over time as the analysis focused on hourly revenue, profit and revenue trend as well as riders demographics.
 
-Data Analysis
+## Data Analysis
 Power Bi was used to visualize the analysis. The Matrix table chart was used to display the hourly (8am - 9pm) average sales revenue per week with the days of the week represented by numbers from 0 - 6 (Sunday to Saturday)
-(screenshot of table created)
-A measure for determing the profit margin was created
-(screenshot of table created)
-Line and column chart was used to display the average profit and average revenue trend over time with drill down of the date through year, month and day
-(screenshot of table created)
-Clustered bar chart wa used to display the sum of revenue by season donut chart for displaying the Rider's demographics.
-(screenshot of table created)
 
-Resuits and findings
+<img width="395" height="433" alt="Capture 14" src="https://github.com/user-attachments/assets/eb1bd127-55a3-4b02-b3c5-e37a0cb1329f" />
+
+ A measure for determing the profit margin was created
+  
+<img width="600" height="37" alt="Capture 15" src="https://github.com/user-attachments/assets/874cb3ae-db5e-4534-815a-3d94f4fa550b" />
+
+Line and column chart was used to display the average profit and average revenue trend over time with drill down of the date through year, month and day
+
+<img width="640" height="265" alt="Capture 17" src="https://github.com/user-attachments/assets/c531077f-398e-43c6-96c6-029b12419590" />
+
+Clustered bar chart was used to display the sum of revenue by season and donut chart for displaying the Rider's demographics.
+
+<img width="653" height="263" alt="18" src="https://github.com/user-attachments/assets/b8bf5f1c-e6d6-4a80-a601-9fde9ad5e991" />
+
+## Resuits and findings
 - On average, revenue increases upward from Wednesday to Saturday, and more revenue are earned in the morning (8am) and early hours of the evening between 4pm  and 7pm, suggesting that day of the week and time of the day could be a factor in earning variability.
 - There are more revenue earned during the second and third quarter of the year.
 - More than 70% of the users are registered
 
-Recommendations 
+## Recommendations 
 - Since a 25% price increase led to a astronomical increase in demand, I will recommend a conservation price increase of 10-15% so as to avoid price ceiling which might cause a drop in demand and the increase could be used to test the market response.
 - Market research should be considered to understand the market environment, customer satisfaction level before considering a competitive price changes.
 - Price segementation strategy can be deployed between registered and casual users.
+<img width="596" height="423" alt="Capture 20" src="https://github.com/user-attachments/assets/6848fb12-c06c-4891-8d8c-30f4069a743c" />
 
-(screenshot of importation created)
-
-Limitations
+## Limitations
 - The values in the `season` column are in numbers from 1 to 4 without interpretation of what each number stands for.
 - The values in the `weekday` column are in numbers from 0 to 6 without proper interpretation. Whether the 0 - 6 signfies Sunday to Saturday or the 0 - 6 signifies Monday to Sunday is not known. For the analysis, 0-6 was intrepreted as Sunday to Saturday. 
