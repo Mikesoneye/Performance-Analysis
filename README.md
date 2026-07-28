@@ -49,10 +49,9 @@ DESCRIBE bike_year_1;
 - The  `bike_share_yr_0` and `bike_share_yr_1` tables were imported into mysql server using LOCAL DATA LOCAL INFILE as shown above, while the `cost_table` was imported using MySQL Workbench Table Data Import Wizard.
 - The `dteday` column was initially stored as a string and converted to the DATE data type using
 
-<img width="475" height="74" alt="Capture p1" src="https://github.com/user-attachments/assets/a3ccc560-c1d5-4ae5-824c-a46071e1e765" />
+<img width="473" height="48" alt="Capture 21" src="https://github.com/user-attachments/assets/4c20413f-80b4-4d05-9c4b-f4eb63ea0b80" />
 
-  
-- `bike_share_yr_0` and `bike_share_yr_1` tables were merged using Union all and joined with `cost_table` using LEFT JOIN. New columns such as `revenue` and `profit` were created for easy performance analysis
+- `bike_share_yr_0` and `bike_share_yr_1` tables were merged using UNION ALL and joined with `cost_table` using LEFT JOIN. New columns such as `revenue` and `profit` were created for easy performance analysis
 - A total of 9 columns plus the 2 newly created columns were selected for analysis so as to optimize query and thereafter exported to Power BI for visualization. The query is here below:
 ```sql
 WITH bike AS (
@@ -78,14 +77,14 @@ ON a.yr = b.yr;
 <img width="858" height="42" alt="Capture 13" src="https://github.com/user-attachments/assets/37157cc4-2404-4703-8bb2-4dbc95a26f90" />
 
 ## Exploratory Data Analysis
-The exploratory data analysis focused on identifying patterns in rider activity, revenue generation, and profitability across different time periods. Particular attention was given to seasonality, hourly demand, weekly trends, and customer demographics to uncover insights that would support pricing decisions.
+The exploratory data analysis focused on identifying patterns in rider activity, revenue generation, and profitability across different time periods. Particular attention was given to seasonality, hourly demand, weekly trends, and Riders demographics to uncover insights that would support pricing decisions.
 
 ## Data Analysis
 Power Bi was used to visualize the analysis. The Matrix table chart was used to display the hourly (8am - 9pm) average sales revenue per week with the days of the week represented by numbers from 0 - 6 (Sunday to Saturday)
 
 <img width="395" height="433" alt="Capture 14" src="https://github.com/user-attachments/assets/eb1bd127-55a3-4b02-b3c5-e37a0cb1329f" />
 
- A measure for determing the profit margin was created
+ A measure for determining the profit margin was created
   
 <img width="600" height="37" alt="Capture 15" src="https://github.com/user-attachments/assets/874cb3ae-db5e-4534-815a-3d94f4fa550b" />
 
@@ -97,7 +96,7 @@ Clustered bar chart was used to display the sum of revenue by season and donut c
 
 <img width="653" height="263" alt="18" src="https://github.com/user-attachments/assets/b8bf5f1c-e6d6-4a80-a601-9fde9ad5e991" />
 
-## Resuits and findings
+## Results and findings
 - Revenue generally increased from Wednesday through Saturday, with peak earnings occurring during the morning commute (around 8:00 AM) and evening commute (4:00 PM–7:00 PM), suggesting that commuting patterns influence revenue generation.
 - Revenue was highest during the second and third quarters, indicating stronger seasonal demand during these periods.
 - Registered riders accounted for over 70% of the total customer base
