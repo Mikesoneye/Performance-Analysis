@@ -11,7 +11,7 @@
 ## Data Sources  
 The dataset was sourced from [github](https://github.com/Gaelim/YT_bike_share) and consists of three tables. The `bike_share_yr_0` table contains 17,290 records across 15 columns, while `bike_share_yr_1` contains 17,468 records with the same schema. The third table, `cost_table`, contains pricing and cost information with 3 columns and 2 rows.
 ## Tools
-- SQL- Database creation, joining and merging of tables
+- MySQL- Database creation, joining and merging of tables
 - Power BI - Visualization
 ## Data Cleaning and Preparation
 - The three dataset were downoladed into the local storage of my laptop. 
